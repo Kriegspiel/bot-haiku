@@ -1,5 +1,9 @@
 # Release Notes
 
+## 1.1.3 — Spectator consent
+
+The bot opts in to the human opponent’s spectator setting and individual approvals for each game. Spectating starts off.
+
 ## 1.1.2 — Fallback retry progress
 
 - Exclude already rejected actions from local fallback selection for the current turn, including provider failure and unavailable-key paths. Preserve the existing preference order, provider limits, budgets and model configuration.
